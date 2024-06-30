@@ -6,6 +6,7 @@ var wordFilePath = "Data\\words_alpha.txt";
 var rules = new IWordRule[]
 {
     new MustHaveMinimumLengthRule(4),
+    new MustHaveMaximumLengthRule(6),
     new MustContainRule('f'),
     //new MustContainRule('b', 'e', 'f', 'l', 'o', 't', 'u'),
     new MustConsistOfRule('b', 'e', 'f', 'l', 'o', 't', 'u'),
