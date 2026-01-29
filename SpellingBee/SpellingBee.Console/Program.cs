@@ -8,7 +8,7 @@ var rules = new IWordRule[]
     new MustHaveMinimumLengthRule(4),
     new MustContainRule('f'),
     //new MustContainRule('b', 'e', 'f', 'l', 'o', 't', 'u'),
-    new MustConsistOfRule('b', 'e', 'f', 'l', 'o', 't', 'u'),
+    new MustConsistOfRule('b', 'e', 'g', 'l', 'o', 't', 'u'),
 };
 
 // Write rules.
